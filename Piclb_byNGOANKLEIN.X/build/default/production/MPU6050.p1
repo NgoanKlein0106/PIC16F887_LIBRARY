@@ -1,0 +1,1217 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"81 ./MPU6050.h
+[; ;./MPU6050.h: 81: void MPUWrite(unsigned int addr, unsigned int data);
+[v _MPUWrite `(v ~T0 @X0 0 ef2`ui`ui ]
+"60 ./Piclb_byNK.h
+[v _MI2C_start `(v ~T0 @X0 0 ef ]
+"66
+[v _MI2CWrite_8bits `(uc ~T0 @X0 0 ef1`ui ]
+"62
+[v _MI2C_stop `(v ~T0 @X0 0 ef ]
+"3573 D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3573: extern volatile __bit ACKSTAT __attribute__((address(0x48E)));
+[v _ACKSTAT `Vb ~T0 @X0 0 e@1166 ]
+"117 C:\Program Files\Microchip\xc8\v3.10\pic\include\c99/stdio.h
+[; ;C:\Program Files\Microchip\xc8\v3.10\pic\include\c99/stdio.h: 117: int printf(const char *restrict, ...);
+[v _printf `(i ~T0 @X0 0 ev`*Cuc ]
+"61 ./Piclb_byNK.h
+[v _MI2C_repeat `(v ~T0 @X0 0 ef ]
+"65
+[v _MI2CRead_8bits `(uc ~T0 @X0 0 ef ]
+"64
+[v _MI2C_NACK `(v ~T0 @X0 0 ef ]
+"63
+[v _MI2C_ACK `(v ~T0 @X0 0 ef ]
+"72
+[v _millis `(ul ~T0 @X0 0 ef ]
+"36 ./myMath.h
+[; ;./myMath.h: 36: float myAtan2(float y, float x);
+[v _myAtan2 `(f ~T0 @X0 0 ef2`f`f ]
+"37
+[; ;./myMath.h: 37: float mySqrt(float x);
+[v _mySqrt `(f ~T0 @X0 0 ef1`f ]
+"54 D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 54: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"61
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 61: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"68
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 68: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"75
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 75: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"161
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 161: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"168
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 168: __asm("PORTA equ 05h");
+[; <" PORTA equ 05h ;# ">
+"230
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 230: __asm("PORTB equ 06h");
+[; <" PORTB equ 06h ;# ">
+"292
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 292: __asm("PORTC equ 07h");
+[; <" PORTC equ 07h ;# ">
+"354
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 354: __asm("PORTD equ 08h");
+[; <" PORTD equ 08h ;# ">
+"416
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 416: __asm("PORTE equ 09h");
+[; <" PORTE equ 09h ;# ">
+"454
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 454: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"461
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 461: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"539
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 539: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"595
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 595: __asm("PIR2 equ 0Dh");
+[; <" PIR2 equ 0Dh ;# ">
+"652
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 652: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"659
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 659: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"666
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 666: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"673
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 673: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"767
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 767: __asm("TMR2 equ 011h");
+[; <" TMR2 equ 011h ;# ">
+"774
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 774: __asm("T2CON equ 012h");
+[; <" T2CON equ 012h ;# ">
+"845
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 845: __asm("SSPBUF equ 013h");
+[; <" SSPBUF equ 013h ;# ">
+"852
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 852: __asm("SSPCON equ 014h");
+[; <" SSPCON equ 014h ;# ">
+"922
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 922: __asm("CCPR1 equ 015h");
+[; <" CCPR1 equ 015h ;# ">
+"929
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 929: __asm("CCPR1L equ 015h");
+[; <" CCPR1L equ 015h ;# ">
+"936
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 936: __asm("CCPR1H equ 016h");
+[; <" CCPR1H equ 016h ;# ">
+"943
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 943: __asm("CCP1CON equ 017h");
+[; <" CCP1CON equ 017h ;# ">
+"1040
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1040: __asm("RCSTA equ 018h");
+[; <" RCSTA equ 018h ;# ">
+"1135
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1135: __asm("TXREG equ 019h");
+[; <" TXREG equ 019h ;# ">
+"1142
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1142: __asm("RCREG equ 01Ah");
+[; <" RCREG equ 01Ah ;# ">
+"1149
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1149: __asm("CCPR2 equ 01Bh");
+[; <" CCPR2 equ 01Bh ;# ">
+"1156
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1156: __asm("CCPR2L equ 01Bh");
+[; <" CCPR2L equ 01Bh ;# ">
+"1163
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1163: __asm("CCPR2H equ 01Ch");
+[; <" CCPR2H equ 01Ch ;# ">
+"1170
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1170: __asm("CCP2CON equ 01Dh");
+[; <" CCP2CON equ 01Dh ;# ">
+"1240
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1240: __asm("ADRESH equ 01Eh");
+[; <" ADRESH equ 01Eh ;# ">
+"1247
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1247: __asm("ADCON0 equ 01Fh");
+[; <" ADCON0 equ 01Fh ;# ">
+"1348
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1348: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"1418
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1418: __asm("TRISA equ 085h");
+[; <" TRISA equ 085h ;# ">
+"1480
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1480: __asm("TRISB equ 086h");
+[; <" TRISB equ 086h ;# ">
+"1542
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1542: __asm("TRISC equ 087h");
+[; <" TRISC equ 087h ;# ">
+"1604
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1604: __asm("TRISD equ 088h");
+[; <" TRISD equ 088h ;# ">
+"1666
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1666: __asm("TRISE equ 089h");
+[; <" TRISE equ 089h ;# ">
+"1704
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1704: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"1760
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1760: __asm("PIE2 equ 08Dh");
+[; <" PIE2 equ 08Dh ;# ">
+"1817
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1817: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"1864
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1864: __asm("OSCCON equ 08Fh");
+[; <" OSCCON equ 08Fh ;# ">
+"1929
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1929: __asm("OSCTUNE equ 090h");
+[; <" OSCTUNE equ 090h ;# ">
+"1981
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 1981: __asm("SSPCON2 equ 091h");
+[; <" SSPCON2 equ 091h ;# ">
+"2043
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2043: __asm("PR2 equ 092h");
+[; <" PR2 equ 092h ;# ">
+"2050
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2050: __asm("SSPADD equ 093h");
+[; <" SSPADD equ 093h ;# ">
+"2057
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2057: __asm("SSPMSK equ 093h");
+[; <" SSPMSK equ 093h ;# ">
+"2062
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2062: __asm("MSK equ 093h");
+[; <" MSK equ 093h ;# ">
+"2179
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2179: __asm("SSPSTAT equ 094h");
+[; <" SSPSTAT equ 094h ;# ">
+"2348
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2348: __asm("WPUB equ 095h");
+[; <" WPUB equ 095h ;# ">
+"2418
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2418: __asm("IOCB equ 096h");
+[; <" IOCB equ 096h ;# ">
+"2488
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2488: __asm("VRCON equ 097h");
+[; <" VRCON equ 097h ;# ">
+"2558
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2558: __asm("TXSTA equ 098h");
+[; <" TXSTA equ 098h ;# ">
+"2644
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2644: __asm("SPBRG equ 099h");
+[; <" SPBRG equ 099h ;# ">
+"2706
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2706: __asm("SPBRGH equ 09Ah");
+[; <" SPBRGH equ 09Ah ;# ">
+"2776
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2776: __asm("PWM1CON equ 09Bh");
+[; <" PWM1CON equ 09Bh ;# ">
+"2846
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2846: __asm("ECCPAS equ 09Ch");
+[; <" ECCPAS equ 09Ch ;# ">
+"2928
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2928: __asm("PSTRCON equ 09Dh");
+[; <" PSTRCON equ 09Dh ;# ">
+"2972
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2972: __asm("ADRESL equ 09Eh");
+[; <" ADRESL equ 09Eh ;# ">
+"2979
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 2979: __asm("ADCON1 equ 09Fh");
+[; <" ADCON1 equ 09Fh ;# ">
+"3013
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3013: __asm("WDTCON equ 0105h");
+[; <" WDTCON equ 0105h ;# ">
+"3066
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3066: __asm("CM1CON0 equ 0107h");
+[; <" CM1CON0 equ 0107h ;# ">
+"3131
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3131: __asm("CM2CON0 equ 0108h");
+[; <" CM2CON0 equ 0108h ;# ">
+"3196
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3196: __asm("CM2CON1 equ 0109h");
+[; <" CM2CON1 equ 0109h ;# ">
+"3247
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3247: __asm("EEDATA equ 010Ch");
+[; <" EEDATA equ 010Ch ;# ">
+"3252
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3252: __asm("EEDAT equ 010Ch");
+[; <" EEDAT equ 010Ch ;# ">
+"3259
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3259: __asm("EEADR equ 010Dh");
+[; <" EEADR equ 010Dh ;# ">
+"3266
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3266: __asm("EEDATH equ 010Eh");
+[; <" EEDATH equ 010Eh ;# ">
+"3273
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3273: __asm("EEADRH equ 010Fh");
+[; <" EEADRH equ 010Fh ;# ">
+"3280
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3280: __asm("SRCON equ 0185h");
+[; <" SRCON equ 0185h ;# ">
+"3337
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3337: __asm("BAUDCTL equ 0187h");
+[; <" BAUDCTL equ 0187h ;# ">
+"3389
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3389: __asm("ANSEL equ 0188h");
+[; <" ANSEL equ 0188h ;# ">
+"3451
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3451: __asm("ANSELH equ 0189h");
+[; <" ANSELH equ 0189h ;# ">
+"3501
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3501: __asm("EECON1 equ 018Ch");
+[; <" EECON1 equ 018Ch ;# ">
+"3546
+[; ;D:/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h: 3546: __asm("EECON2 equ 018Dh");
+[; <" EECON2 equ 018Dh ;# ">
+"36 ./Piclb_byNK.h
+[p x FOSC  =  HS         ]
+"37
+[p x WDTE  =  OFF        ]
+"38
+[p x PWRTE  =  ON        ]
+"39
+[p x BOREN  =  OFF        ]
+"40
+[p x LVP  =  OFF         ]
+"41
+[p x CPD  =  ON         ]
+"42
+[p x WRT  =  OFF         ]
+"43
+[p x CP  =  ON ]
+"124 ./MPU6050.h
+[; ;./MPU6050.h: 124: unsigned long int t1 = 1100,
+[v _t1 `ul ~T0 @X0 1 e ]
+[i _t1
+-> -> -> 1100 `i `l `ul
+]
+"125
+[; ;./MPU6050.h: 125:                   t2 = 1100,
+[v _t2 `ul ~T0 @X0 1 e ]
+[i _t2
+-> -> -> 1100 `i `l `ul
+]
+"126
+[; ;./MPU6050.h: 126:                   t3 = 1100,
+[v _t3 `ul ~T0 @X0 1 e ]
+[i _t3
+-> -> -> 1100 `i `l `ul
+]
+"127
+[; ;./MPU6050.h: 127:                   t4 = 0,
+[v _t4 `ul ~T0 @X0 1 e ]
+[i _t4
+-> -> -> 0 `i `l `ul
+]
+"128
+[; ;./MPU6050.h: 128:                   t5 = 0,
+[v _t5 `ul ~T0 @X0 1 e ]
+[i _t5
+-> -> -> 0 `i `l `ul
+]
+"129
+[; ;./MPU6050.h: 129:                   t6 = 0,
+[v _t6 `ul ~T0 @X0 1 e ]
+[i _t6
+-> -> -> 0 `i `l `ul
+]
+"130
+[; ;./MPU6050.h: 130:                   toffset = 1000,
+[v _toffset `ul ~T0 @X0 1 e ]
+[i _toffset
+-> -> -> 1000 `i `l `ul
+]
+"131
+[; ;./MPU6050.h: 131:                   tAngleY = 1500,
+[v _tAngleY `ul ~T0 @X0 1 e ]
+[i _tAngleY
+-> -> -> 1500 `i `l `ul
+]
+"132
+[; ;./MPU6050.h: 132:                   T = 5;
+[v _T `ul ~T0 @X0 1 e ]
+[i _T
+-> -> -> 5 `i `l `ul
+]
+"135
+[; ;./MPU6050.h: 135: float AGX = 0;
+[v _AGX `f ~T0 @X0 1 e ]
+[i _AGX
+-> -> 0 `i `f
+]
+"136
+[; ;./MPU6050.h: 136: float AGY = 0;
+[v _AGY `f ~T0 @X0 1 e ]
+[i _AGY
+-> -> 0 `i `f
+]
+"137
+[; ;./MPU6050.h: 137: float AGZ = 0;
+[v _AGZ `f ~T0 @X0 1 e ]
+[i _AGZ
+-> -> 0 `i `f
+]
+"139
+[; ;./MPU6050.h: 139: int X=0, Y=0, Z=0;
+[v _X `i ~T0 @X0 1 e ]
+[i _X
+-> 0 `i
+]
+[v _Y `i ~T0 @X0 1 e ]
+[i _Y
+-> 0 `i
+]
+[v _Z `i ~T0 @X0 1 e ]
+[i _Z
+-> 0 `i
+]
+"13 MPU6050.c
+[; ;MPU6050.c: 13: void MPU_init(void) {
+[v _MPU_init `(v ~T0 @X0 1 ef ]
+{
+[e :U _MPU_init ]
+[f ]
+"14
+[; ;MPU6050.c: 14:     MPUWrite(0x19, 0x00);
+[e ( _MPUWrite (2 , -> -> 25 `i `ui -> -> 0 `i `ui ]
+"15
+[; ;MPU6050.c: 15:     MPUWrite(0x1A, 0x03);
+[e ( _MPUWrite (2 , -> -> 26 `i `ui -> -> 3 `i `ui ]
+"18
+[; ;MPU6050.c: 18:     MPUWrite(0x1B, 0x08);
+[e ( _MPUWrite (2 , -> -> 27 `i `ui -> -> 8 `i `ui ]
+"20
+[; ;MPU6050.c: 20:     MPUWrite(0x1C, 0x00);
+[e ( _MPUWrite (2 , -> -> 28 `i `ui -> -> 0 `i `ui ]
+"22
+[; ;MPU6050.c: 22:     MPUWrite(0x6B, 0x01);
+[e ( _MPUWrite (2 , -> -> 107 `i `ui -> -> 1 `i `ui ]
+"24
+[; ;MPU6050.c: 24: }
+[e :UE 144 ]
+}
+"26
+[; ;MPU6050.c: 26: void MPU_check(void) {
+[v _MPU_check `(v ~T0 @X0 1 ef ]
+{
+[e :U _MPU_check ]
+[f ]
+"27
+[; ;MPU6050.c: 27:     MI2C_start();
+[e ( _MI2C_start ..  ]
+"28
+[; ;MPU6050.c: 28:     MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"29
+[; ;MPU6050.c: 29:     MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"30
+[; ;MPU6050.c: 30:     if (ACKSTAT == 0) {
+[e $ ! == -> _ACKSTAT `i -> 0 `i 146  ]
+{
+"31
+[; ;MPU6050.c: 31:         printf("Correct address\r\n");
+[e ( _printf :s 1C ]
+"32
+[; ;MPU6050.c: 32:         int data;
+[v _data `i ~T0 @X0 1 a ]
+"33
+[; ;MPU6050.c: 33:         MI2C_start();
+[e ( _MI2C_start ..  ]
+"34
+[; ;MPU6050.c: 34:         MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"35
+[; ;MPU6050.c: 35:         MI2CWrite_8bits(0x75);
+[e ( _MI2CWrite_8bits (1 -> -> 117 `i `ui ]
+"36
+[; ;MPU6050.c: 36:         MI2C_repeat();
+[e ( _MI2C_repeat ..  ]
+"37
+[; ;MPU6050.c: 37:         MI2CWrite_8bits(0x68<<1 | 1);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 1 `i `ui ]
+"38
+[; ;MPU6050.c: 38:         data = MI2CRead_8bits();
+[e = _data -> ( _MI2CRead_8bits ..  `i ]
+"39
+[; ;MPU6050.c: 39:         MI2C_NACK();
+[e ( _MI2C_NACK ..  ]
+"40
+[; ;MPU6050.c: 40:         MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"41
+[; ;MPU6050.c: 41:         if (data == 0x68) printf("Communication successful!\r\n");
+[e $ ! == _data -> 104 `i 147  ]
+[e ( _printf :s 2C ]
+[e $U 148  ]
+"42
+[; ;MPU6050.c: 42:         else printf("Communication fail\r\n");
+[e :U 147 ]
+[e ( _printf :s 3C ]
+[e :U 148 ]
+"43
+[; ;MPU6050.c: 43:     } else printf("Wrong address\r\n");
+}
+[e $U 149  ]
+[e :U 146 ]
+[e ( _printf :s 4C ]
+[e :U 149 ]
+"44
+[; ;MPU6050.c: 44: }
+[e :UE 145 ]
+}
+"46
+[; ;MPU6050.c: 46: void MPUWrite(unsigned int addr, unsigned int data) {
+[v _MPUWrite `(v ~T0 @X0 1 ef2`ui`ui ]
+{
+[e :U _MPUWrite ]
+[v _addr `ui ~T0 @X0 1 r1 ]
+[v _data `ui ~T0 @X0 1 r2 ]
+[f ]
+"47
+[; ;MPU6050.c: 47:     MI2C_start();
+[e ( _MI2C_start ..  ]
+"48
+[; ;MPU6050.c: 48:     MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"49
+[; ;MPU6050.c: 49:     MI2CWrite_8bits(addr);
+[e ( _MI2CWrite_8bits (1 _addr ]
+"50
+[; ;MPU6050.c: 50:     MI2CWrite_8bits(data);
+[e ( _MI2CWrite_8bits (1 _data ]
+"51
+[; ;MPU6050.c: 51:     MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"52
+[; ;MPU6050.c: 52: }
+[e :UE 150 ]
+}
+"54
+[; ;MPU6050.c: 54: int MPU_RawGyroX(void) {
+[v _MPU_RawGyroX `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawGyroX ]
+[f ]
+"55
+[; ;MPU6050.c: 55:     int H, L;
+[v _H `i ~T0 @X0 1 a ]
+[v _L `i ~T0 @X0 1 a ]
+"56
+[; ;MPU6050.c: 56:     MI2C_start();
+[e ( _MI2C_start ..  ]
+"57
+[; ;MPU6050.c: 57:     MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"58
+[; ;MPU6050.c: 58:     MI2CWrite_8bits(0X43 | 0x80);
+[e ( _MI2CWrite_8bits (1 -> | -> 67 `i -> 128 `i `ui ]
+"59
+[; ;MPU6050.c: 59:     MI2C_repeat();
+[e ( _MI2C_repeat ..  ]
+"60
+[; ;MPU6050.c: 60:     MI2CWrite_8bits(0x68<<1 | 1);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 1 `i `ui ]
+"61
+[; ;MPU6050.c: 61:     H = MI2CRead_8bits();
+[e = _H -> ( _MI2CRead_8bits ..  `i ]
+"62
+[; ;MPU6050.c: 62:     MI2C_ACK();
+[e ( _MI2C_ACK ..  ]
+"63
+[; ;MPU6050.c: 63:     L = MI2CRead_8bits();
+[e = _L -> ( _MI2CRead_8bits ..  `i ]
+"64
+[; ;MPU6050.c: 64:     MI2C_NACK();
+[e ( _MI2C_NACK ..  ]
+"65
+[; ;MPU6050.c: 65:     MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"66
+[; ;MPU6050.c: 66:     return (H << 8) | L;
+[e ) | << _H -> 8 `i _L ]
+[e $UE 151  ]
+"67
+[; ;MPU6050.c: 67: }
+[e :UE 151 ]
+}
+"69
+[; ;MPU6050.c: 69: int MPU_RawGyroY(void) {
+[v _MPU_RawGyroY `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawGyroY ]
+[f ]
+"70
+[; ;MPU6050.c: 70:     int H, L;
+[v _H `i ~T0 @X0 1 a ]
+[v _L `i ~T0 @X0 1 a ]
+"71
+[; ;MPU6050.c: 71:     MI2C_start();
+[e ( _MI2C_start ..  ]
+"72
+[; ;MPU6050.c: 72:     MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"73
+[; ;MPU6050.c: 73:     MI2CWrite_8bits(0X45 | 0x80);
+[e ( _MI2CWrite_8bits (1 -> | -> 69 `i -> 128 `i `ui ]
+"74
+[; ;MPU6050.c: 74:     MI2C_repeat();
+[e ( _MI2C_repeat ..  ]
+"75
+[; ;MPU6050.c: 75:     MI2CWrite_8bits(0x68<<1 | 1);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 1 `i `ui ]
+"76
+[; ;MPU6050.c: 76:     H = MI2CRead_8bits();
+[e = _H -> ( _MI2CRead_8bits ..  `i ]
+"77
+[; ;MPU6050.c: 77:     MI2C_ACK();
+[e ( _MI2C_ACK ..  ]
+"78
+[; ;MPU6050.c: 78:     L = MI2CRead_8bits();
+[e = _L -> ( _MI2CRead_8bits ..  `i ]
+"79
+[; ;MPU6050.c: 79:     MI2C_NACK();
+[e ( _MI2C_NACK ..  ]
+"80
+[; ;MPU6050.c: 80:     MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"81
+[; ;MPU6050.c: 81:     return (H << 8) | L;
+[e ) | << _H -> 8 `i _L ]
+[e $UE 152  ]
+"82
+[; ;MPU6050.c: 82: }
+[e :UE 152 ]
+}
+"84
+[; ;MPU6050.c: 84: int MPU_RawGyroZ(void) {
+[v _MPU_RawGyroZ `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawGyroZ ]
+[f ]
+"85
+[; ;MPU6050.c: 85:     int H, L;
+[v _H `i ~T0 @X0 1 a ]
+[v _L `i ~T0 @X0 1 a ]
+"86
+[; ;MPU6050.c: 86:     MI2C_start();
+[e ( _MI2C_start ..  ]
+"87
+[; ;MPU6050.c: 87:     MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"88
+[; ;MPU6050.c: 88:     MI2CWrite_8bits(0X47 | 0x80);
+[e ( _MI2CWrite_8bits (1 -> | -> 71 `i -> 128 `i `ui ]
+"89
+[; ;MPU6050.c: 89:     MI2C_repeat();
+[e ( _MI2C_repeat ..  ]
+"90
+[; ;MPU6050.c: 90:     MI2CWrite_8bits(0x68<<1 | 1);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 1 `i `ui ]
+"91
+[; ;MPU6050.c: 91:     H = MI2CRead_8bits();
+[e = _H -> ( _MI2CRead_8bits ..  `i ]
+"92
+[; ;MPU6050.c: 92:     MI2C_ACK();
+[e ( _MI2C_ACK ..  ]
+"93
+[; ;MPU6050.c: 93:     L = MI2CRead_8bits();
+[e = _L -> ( _MI2CRead_8bits ..  `i ]
+"94
+[; ;MPU6050.c: 94:     MI2C_NACK();
+[e ( _MI2C_NACK ..  ]
+"95
+[; ;MPU6050.c: 95:     MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"96
+[; ;MPU6050.c: 96:     return (H << 8) | L;
+[e ) | << _H -> 8 `i _L ]
+[e $UE 153  ]
+"97
+[; ;MPU6050.c: 97: }
+[e :UE 153 ]
+}
+"99
+[; ;MPU6050.c: 99: int MPU_RawXO(void){
+[v _MPU_RawXO `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawXO ]
+[f ]
+"100
+[; ;MPU6050.c: 100:     unsigned int c = 0;
+[v _c `ui ~T0 @X0 1 a ]
+[e = _c -> -> 0 `i `ui ]
+"101
+[; ;MPU6050.c: 101:     long int a = 0;
+[v _a `l ~T0 @X0 1 a ]
+[e = _a -> -> 0 `i `l ]
+"102
+[; ;MPU6050.c: 102:     while (c<101){
+[e $U 155  ]
+[e :U 156 ]
+{
+"103
+[; ;MPU6050.c: 103:         if(millis() - t5 > 10){
+[e $ ! > - ( _millis ..  _t5 -> -> -> 10 `i `l `ul 158  ]
+{
+"104
+[; ;MPU6050.c: 104:         a += MPU_RawGyroX();
+[e =+ _a -> ( _MPU_RawGyroX ..  `l ]
+"105
+[; ;MPU6050.c: 105:         c++;
+[e ++ _c -> -> 1 `i `ui ]
+"106
+[; ;MPU6050.c: 106:         t5 = millis();
+[e = _t5 ( _millis ..  ]
+"107
+[; ;MPU6050.c: 107:         }
+}
+[e :U 158 ]
+"108
+[; ;MPU6050.c: 108:     }
+}
+[e :U 155 ]
+"102
+[; ;MPU6050.c: 102:     while (c<101){
+[e $ < _c -> -> 101 `i `ui 156  ]
+[e :U 157 ]
+"109
+[; ;MPU6050.c: 109:     if(c == 0) return 0;
+[e $ ! == _c -> -> 0 `i `ui 159  ]
+[e ) -> 0 `i ]
+[e $UE 154  ]
+[e :U 159 ]
+"110
+[; ;MPU6050.c: 110:     return a/c;
+[e ) -> / _a -> _c `l `i ]
+[e $UE 154  ]
+"111
+[; ;MPU6050.c: 111: }
+[e :UE 154 ]
+}
+"112
+[; ;MPU6050.c: 112: int MPU_RawYO(void){
+[v _MPU_RawYO `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawYO ]
+[f ]
+"113
+[; ;MPU6050.c: 113:     unsigned int c = 0;
+[v _c `ui ~T0 @X0 1 a ]
+[e = _c -> -> 0 `i `ui ]
+"114
+[; ;MPU6050.c: 114:     long int a = 0;
+[v _a `l ~T0 @X0 1 a ]
+[e = _a -> -> 0 `i `l ]
+"115
+[; ;MPU6050.c: 115:     while (c<101){
+[e $U 161  ]
+[e :U 162 ]
+{
+"116
+[; ;MPU6050.c: 116:         if(millis() - t4 > 10){
+[e $ ! > - ( _millis ..  _t4 -> -> -> 10 `i `l `ul 164  ]
+{
+"117
+[; ;MPU6050.c: 117:         a += MPU_RawGyroY();
+[e =+ _a -> ( _MPU_RawGyroY ..  `l ]
+"118
+[; ;MPU6050.c: 118:         c++;
+[e ++ _c -> -> 1 `i `ui ]
+"119
+[; ;MPU6050.c: 119:         t4 = millis();
+[e = _t4 ( _millis ..  ]
+"120
+[; ;MPU6050.c: 120:         }
+}
+[e :U 164 ]
+"121
+[; ;MPU6050.c: 121:     }
+}
+[e :U 161 ]
+"115
+[; ;MPU6050.c: 115:     while (c<101){
+[e $ < _c -> -> 101 `i `ui 162  ]
+[e :U 163 ]
+"122
+[; ;MPU6050.c: 122:     if (c == 0) return 0;
+[e $ ! == _c -> -> 0 `i `ui 165  ]
+[e ) -> 0 `i ]
+[e $UE 160  ]
+[e :U 165 ]
+"123
+[; ;MPU6050.c: 123:     return a/c;
+[e ) -> / _a -> _c `l `i ]
+[e $UE 160  ]
+"124
+[; ;MPU6050.c: 124: }
+[e :UE 160 ]
+}
+"125
+[; ;MPU6050.c: 125: int MPU_RawZO(void){
+[v _MPU_RawZO `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawZO ]
+[f ]
+"126
+[; ;MPU6050.c: 126:     unsigned int c = 0;
+[v _c `ui ~T0 @X0 1 a ]
+[e = _c -> -> 0 `i `ui ]
+"127
+[; ;MPU6050.c: 127:     long int a = 0;
+[v _a `l ~T0 @X0 1 a ]
+[e = _a -> -> 0 `i `l ]
+"128
+[; ;MPU6050.c: 128:     while (c<101){
+[e $U 167  ]
+[e :U 168 ]
+{
+"129
+[; ;MPU6050.c: 129:         if(millis() - t6 > 10){
+[e $ ! > - ( _millis ..  _t6 -> -> -> 10 `i `l `ul 170  ]
+{
+"130
+[; ;MPU6050.c: 130:         a += MPU_RawGyroZ();
+[e =+ _a -> ( _MPU_RawGyroZ ..  `l ]
+"131
+[; ;MPU6050.c: 131:         c++;
+[e ++ _c -> -> 1 `i `ui ]
+"132
+[; ;MPU6050.c: 132:         t6 = millis();
+[e = _t6 ( _millis ..  ]
+"133
+[; ;MPU6050.c: 133:         }
+}
+[e :U 170 ]
+"134
+[; ;MPU6050.c: 134:     }
+}
+[e :U 167 ]
+"128
+[; ;MPU6050.c: 128:     while (c<101){
+[e $ < _c -> -> 101 `i `ui 168  ]
+[e :U 169 ]
+"135
+[; ;MPU6050.c: 135:     if(c == 0) return 0;
+[e $ ! == _c -> -> 0 `i `ui 171  ]
+[e ) -> 0 `i ]
+[e $UE 166  ]
+[e :U 171 ]
+"136
+[; ;MPU6050.c: 136:     return a/c;
+[e ) -> / _a -> _c `l `i ]
+[e $UE 166  ]
+"137
+[; ;MPU6050.c: 137: }
+[e :UE 166 ]
+}
+"138
+[; ;MPU6050.c: 138: unsigned char MPU_offset(void){
+[v _MPU_offset `(uc ~T0 @X0 1 ef ]
+{
+[e :U _MPU_offset ]
+[f ]
+"140
+[; ;MPU6050.c: 140:     Y = MPU_RawYO();
+[e = _Y ( _MPU_RawYO ..  ]
+"142
+[; ;MPU6050.c: 142:     return 1;
+[e ) -> -> 1 `i `uc ]
+[e $UE 172  ]
+"143
+[; ;MPU6050.c: 143: }
+[e :UE 172 ]
+}
+"144
+[; ;MPU6050.c: 144: int MPU_RawAccelX(void) {
+[v _MPU_RawAccelX `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawAccelX ]
+[f ]
+"145
+[; ;MPU6050.c: 145:     int H, L;
+[v _H `i ~T0 @X0 1 a ]
+[v _L `i ~T0 @X0 1 a ]
+"146
+[; ;MPU6050.c: 146:     MI2C_start();
+[e ( _MI2C_start ..  ]
+"147
+[; ;MPU6050.c: 147:     MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"148
+[; ;MPU6050.c: 148:     MI2CWrite_8bits(0X3B | 0x80);
+[e ( _MI2CWrite_8bits (1 -> | -> 59 `i -> 128 `i `ui ]
+"149
+[; ;MPU6050.c: 149:     MI2C_repeat();
+[e ( _MI2C_repeat ..  ]
+"150
+[; ;MPU6050.c: 150:     MI2CWrite_8bits(0x68<<1 | 1);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 1 `i `ui ]
+"151
+[; ;MPU6050.c: 151:     H = MI2CRead_8bits();
+[e = _H -> ( _MI2CRead_8bits ..  `i ]
+"152
+[; ;MPU6050.c: 152:     MI2C_ACK();
+[e ( _MI2C_ACK ..  ]
+"153
+[; ;MPU6050.c: 153:     L = MI2CRead_8bits();
+[e = _L -> ( _MI2CRead_8bits ..  `i ]
+"154
+[; ;MPU6050.c: 154:     MI2C_NACK();
+[e ( _MI2C_NACK ..  ]
+"155
+[; ;MPU6050.c: 155:     MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"156
+[; ;MPU6050.c: 156:     return (H << 8) | L;
+[e ) | << _H -> 8 `i _L ]
+[e $UE 173  ]
+"157
+[; ;MPU6050.c: 157: }
+[e :UE 173 ]
+}
+"159
+[; ;MPU6050.c: 159: int MPU_RawAccelY(void) {
+[v _MPU_RawAccelY `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawAccelY ]
+[f ]
+"160
+[; ;MPU6050.c: 160:     int H, L;
+[v _H `i ~T0 @X0 1 a ]
+[v _L `i ~T0 @X0 1 a ]
+"161
+[; ;MPU6050.c: 161:     MI2C_start();
+[e ( _MI2C_start ..  ]
+"162
+[; ;MPU6050.c: 162:     MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"163
+[; ;MPU6050.c: 163:     MI2CWrite_8bits(0X3D | 0x80);
+[e ( _MI2CWrite_8bits (1 -> | -> 61 `i -> 128 `i `ui ]
+"164
+[; ;MPU6050.c: 164:     MI2C_repeat();
+[e ( _MI2C_repeat ..  ]
+"165
+[; ;MPU6050.c: 165:     MI2CWrite_8bits(0x68<<1 | 1);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 1 `i `ui ]
+"166
+[; ;MPU6050.c: 166:     H = MI2CRead_8bits();
+[e = _H -> ( _MI2CRead_8bits ..  `i ]
+"167
+[; ;MPU6050.c: 167:     MI2C_ACK();
+[e ( _MI2C_ACK ..  ]
+"168
+[; ;MPU6050.c: 168:     L = MI2CRead_8bits();
+[e = _L -> ( _MI2CRead_8bits ..  `i ]
+"169
+[; ;MPU6050.c: 169:     MI2C_NACK();
+[e ( _MI2C_NACK ..  ]
+"170
+[; ;MPU6050.c: 170:     MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"171
+[; ;MPU6050.c: 171:     return (H << 8) | L;
+[e ) | << _H -> 8 `i _L ]
+[e $UE 174  ]
+"172
+[; ;MPU6050.c: 172: }
+[e :UE 174 ]
+}
+"174
+[; ;MPU6050.c: 174: int MPU_RawAccelZ(void) {
+[v _MPU_RawAccelZ `(i ~T0 @X0 1 ef ]
+{
+[e :U _MPU_RawAccelZ ]
+[f ]
+"175
+[; ;MPU6050.c: 175:     int H, L;
+[v _H `i ~T0 @X0 1 a ]
+[v _L `i ~T0 @X0 1 a ]
+"176
+[; ;MPU6050.c: 176:     MI2C_start();
+[e ( _MI2C_start ..  ]
+"177
+[; ;MPU6050.c: 177:     MI2CWrite_8bits(0x68<<1 | 0);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 0 `i `ui ]
+"178
+[; ;MPU6050.c: 178:     MI2CWrite_8bits(0X3F | 0x80);
+[e ( _MI2CWrite_8bits (1 -> | -> 63 `i -> 128 `i `ui ]
+"179
+[; ;MPU6050.c: 179:     MI2C_repeat();
+[e ( _MI2C_repeat ..  ]
+"180
+[; ;MPU6050.c: 180:     MI2CWrite_8bits(0x68<<1 | 1);
+[e ( _MI2CWrite_8bits (1 -> | << -> 104 `i -> 1 `i -> 1 `i `ui ]
+"181
+[; ;MPU6050.c: 181:     H = MI2CRead_8bits();
+[e = _H -> ( _MI2CRead_8bits ..  `i ]
+"182
+[; ;MPU6050.c: 182:     MI2C_ACK();
+[e ( _MI2C_ACK ..  ]
+"183
+[; ;MPU6050.c: 183:     L = MI2CRead_8bits();
+[e = _L -> ( _MI2CRead_8bits ..  `i ]
+"184
+[; ;MPU6050.c: 184:     MI2C_NACK();
+[e ( _MI2C_NACK ..  ]
+"185
+[; ;MPU6050.c: 185:     MI2C_stop();
+[e ( _MI2C_stop ..  ]
+"186
+[; ;MPU6050.c: 186:     return (H << 8) | L;
+[e ) | << _H -> 8 `i _L ]
+[e $UE 175  ]
+"187
+[; ;MPU6050.c: 187: }
+[e :UE 175 ]
+}
+"189
+[; ;MPU6050.c: 189: float MPU_AccelX(void) {
+[v _MPU_AccelX `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_AccelX ]
+[f ]
+"190
+[; ;MPU6050.c: 190:     return ((float)MPU_RawAccelX() / 16384);
+[e ) / -> ( _MPU_RawAccelX ..  `f -> -> 16384 `i `f ]
+[e $UE 176  ]
+"191
+[; ;MPU6050.c: 191: }
+[e :UE 176 ]
+}
+"193
+[; ;MPU6050.c: 193: float MPU_AccelY(void) {
+[v _MPU_AccelY `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_AccelY ]
+[f ]
+"194
+[; ;MPU6050.c: 194:     return ((float)MPU_RawAccelY() / 16384);
+[e ) / -> ( _MPU_RawAccelY ..  `f -> -> 16384 `i `f ]
+[e $UE 177  ]
+"195
+[; ;MPU6050.c: 195: }
+[e :UE 177 ]
+}
+"197
+[; ;MPU6050.c: 197: float MPU_AccelZ(void) {
+[v _MPU_AccelZ `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_AccelZ ]
+[f ]
+"198
+[; ;MPU6050.c: 198:     return ((float)MPU_RawAccelZ() / 16384);
+[e ) / -> ( _MPU_RawAccelZ ..  `f -> -> 16384 `i `f ]
+[e $UE 178  ]
+"199
+[; ;MPU6050.c: 199: }
+[e :UE 178 ]
+}
+"201
+[; ;MPU6050.c: 201: float MPU_GyroX(void) {
+[v _MPU_GyroX `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_GyroX ]
+[f ]
+"202
+[; ;MPU6050.c: 202:     return ((float)MPU_RawGyroX()- X)/ 65.5;
+[e ) -> / -> - -> ( _MPU_RawGyroX ..  `f -> _X `f `d .65.5 `f ]
+[e $UE 179  ]
+"203
+[; ;MPU6050.c: 203: }
+[e :UE 179 ]
+}
+"205
+[; ;MPU6050.c: 205: float MPU_GyroY(void) {
+[v _MPU_GyroY `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_GyroY ]
+[f ]
+"206
+[; ;MPU6050.c: 206:     return ((float)MPU_RawGyroY() - Y) / 65.5;
+[e ) -> / -> - -> ( _MPU_RawGyroY ..  `f -> _Y `f `d .65.5 `f ]
+[e $UE 180  ]
+"207
+[; ;MPU6050.c: 207: }
+[e :UE 180 ]
+}
+"209
+[; ;MPU6050.c: 209: float MPU_GyroZ(void) {
+[v _MPU_GyroZ `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_GyroZ ]
+[f ]
+"210
+[; ;MPU6050.c: 210:     return ((float)MPU_RawGyroZ() - Z) / 65.5;
+[e ) -> / -> - -> ( _MPU_RawGyroZ ..  `f -> _Z `f `d .65.5 `f ]
+[e $UE 181  ]
+"211
+[; ;MPU6050.c: 211: }
+[e :UE 181 ]
+}
+"213
+[; ;MPU6050.c: 213: float MPU_AGX(void) {
+[v _MPU_AGX `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_AGX ]
+[f ]
+"214
+[; ;MPU6050.c: 214:     if(millis() - t1 >= T){
+[e $ ! >= - ( _millis ..  _t1 _T 183  ]
+{
+"215
+[; ;MPU6050.c: 215:         t1 = millis();
+[e = _t1 ( _millis ..  ]
+"217
+[; ;MPU6050.c: 217:         AGX = AGX + (T * MPU_GyroX())/1000;
+[e = _AGX + _AGX / * -> _T `f ( _MPU_GyroX ..  -> -> 1000 `i `f ]
+"218
+[; ;MPU6050.c: 218:     }
+}
+[e :U 183 ]
+"219
+[; ;MPU6050.c: 219:     return AGX;
+[e ) _AGX ]
+[e $UE 182  ]
+"220
+[; ;MPU6050.c: 220: }
+[e :UE 182 ]
+}
+"222
+[; ;MPU6050.c: 222: float MPU_AGY(void) {
+[v _MPU_AGY `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_AGY ]
+[f ]
+"223
+[; ;MPU6050.c: 223:     if(millis() - t2 >= T){
+[e $ ! >= - ( _millis ..  _t2 _T 185  ]
+{
+"224
+[; ;MPU6050.c: 224:         t2 = millis();
+[e = _t2 ( _millis ..  ]
+"226
+[; ;MPU6050.c: 226:         AGY = AGY + (T * MPU_GyroY())/1000;
+[e = _AGY + _AGY / * -> _T `f ( _MPU_GyroY ..  -> -> 1000 `i `f ]
+"227
+[; ;MPU6050.c: 227:     }
+}
+[e :U 185 ]
+"228
+[; ;MPU6050.c: 228:     return AGY;
+[e ) _AGY ]
+[e $UE 184  ]
+"229
+[; ;MPU6050.c: 229: }
+[e :UE 184 ]
+}
+"231
+[; ;MPU6050.c: 231: float MPU_AGZ(void) {
+[v _MPU_AGZ `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_AGZ ]
+[f ]
+"232
+[; ;MPU6050.c: 232:     if(millis() - t3 >= T){
+[e $ ! >= - ( _millis ..  _t3 _T 187  ]
+{
+"233
+[; ;MPU6050.c: 233:         t3 = millis();
+[e = _t3 ( _millis ..  ]
+"235
+[; ;MPU6050.c: 235:         AGZ = AGZ + (T * MPU_GyroZ())/1000;
+[e = _AGZ + _AGZ / * -> _T `f ( _MPU_GyroZ ..  -> -> 1000 `i `f ]
+"236
+[; ;MPU6050.c: 236:     }
+}
+[e :U 187 ]
+"237
+[; ;MPU6050.c: 237:     return AGZ;
+[e ) _AGZ ]
+[e $UE 186  ]
+"238
+[; ;MPU6050.c: 238: }
+[e :UE 186 ]
+}
+"240
+[; ;MPU6050.c: 240: float MPU_AAX(void){
+[v _MPU_AAX `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_AAX ]
+[f ]
+"241
+[; ;MPU6050.c: 241:     return myAtan2(MPU_AccelY(), mySqrt(MPU_AccelX()*MPU_AccelX() + MPU_AccelZ()*MPU_AccelZ()))*180/3.14159265358979323846;
+[e ) -> / -> * ( _myAtan2 (2 , ( _MPU_AccelY ..  ( _mySqrt (1 + * ( _MPU_AccelX ..  ( _MPU_AccelX ..  * ( _MPU_AccelZ ..  ( _MPU_AccelZ ..  -> -> 180 `i `f `d .3.14159265358979323846 `f ]
+[e $UE 188  ]
+"242
+[; ;MPU6050.c: 242: }
+[e :UE 188 ]
+}
+"243
+[; ;MPU6050.c: 243: float MPU_AAY(void){
+[v _MPU_AAY `(f ~T0 @X0 1 ef ]
+{
+[e :U _MPU_AAY ]
+[f ]
+"244
+[; ;MPU6050.c: 244:     return myAtan2(MPU_AccelX(), mySqrt(MPU_AccelY()*MPU_AccelY() + MPU_AccelZ()*MPU_AccelZ()))*(-180)/3.14159265358979323846;
+[e ) -> / -> * ( _myAtan2 (2 , ( _MPU_AccelX ..  ( _mySqrt (1 + * ( _MPU_AccelY ..  ( _MPU_AccelY ..  * ( _MPU_AccelZ ..  ( _MPU_AccelZ ..  -> -U -> 180 `i `f `d .3.14159265358979323846 `f ]
+[e $UE 189  ]
+"245
+[; ;MPU6050.c: 245: }
+[e :UE 189 ]
+}
+"246
+[; ;MPU6050.c: 246: float Interal = 0;
+[v _Interal `f ~T0 @X0 1 e ]
+[i _Interal
+-> -> 0 `i `f
+]
+"247
+[; ;MPU6050.c: 247: int SUM = 0;
+[v _SUM `i ~T0 @X0 1 e ]
+[i _SUM
+-> 0 `i
+]
+"248
+[; ;MPU6050.c: 248: int AngleY(void){
+[v _AngleY `(i ~T0 @X0 1 ef ]
+{
+[e :U _AngleY ]
+[f ]
+"251
+[; ;MPU6050.c: 251:     if (millis() - tAngleY >= T){
+[e $ ! >= - ( _millis ..  _tAngleY _T 191  ]
+{
+"252
+[; ;MPU6050.c: 252:     float d = millis() - tAngleY;
+[v _d `f ~T0 @X0 1 a ]
+[e = _d -> - ( _millis ..  _tAngleY `f ]
+"253
+[; ;MPU6050.c: 253:     tAngleY = millis();
+[e = _tAngleY ( _millis ..  ]
+"254
+[; ;MPU6050.c: 254:     Interal = (Interal + (d* MPU_GyroY()/ 1000));
+[e = _Interal + _Interal / * _d ( _MPU_GyroY ..  -> -> 1000 `i `f ]
+"255
+[; ;MPU6050.c: 255:     SUM = 0.98 * Interal + 0.02*MPU_AAY();
+[e = _SUM -> + * .0.98 -> _Interal `d * .0.02 -> ( _MPU_AAY ..  `d `i ]
+"256
+[; ;MPU6050.c: 256:     }
+}
+[e :U 191 ]
+"257
+[; ;MPU6050.c: 257:     return SUM;
+[e ) _SUM ]
+[e $UE 190  ]
+"258
+[; ;MPU6050.c: 258: }
+[e :UE 190 ]
+}
+[p f _printf 8388608 ]
+[a 1C 67 111 114 114 101 99 116 32 97 100 100 114 101 115 115 13 10 0 ]
+[a 4C 87 114 111 110 103 32 97 100 100 114 101 115 115 13 10 0 ]
+[a 3C 67 111 109 109 117 110 105 99 97 116 105 111 110 32 102 97 105 108 13 10 0 ]
+[a 2C 67 111 109 109 117 110 105 99 97 116 105 111 110 32 115 117 99 99 101 115 115 102 117 108 33 13 10 0 ]
